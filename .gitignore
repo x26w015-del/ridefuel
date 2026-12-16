@@ -1,0 +1,10 @@
+# 依存パッケージ（npm install で作られる）
+node_modules/
+# OS・エディタのゴミ
+.DS_Store
+.vscode/
+# 秘密情報を入れたファイルは絶対にコミットしない
+.env
+.env.*
+# TypeScript のキャッシュ
+*.tsbuildinfo
